@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "ivalua-connector",
   "version": "0.1.0",
   "name": "Ivalua",
@@ -178,6 +178,7 @@
             "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -241,7 +242,6 @@
         },
         "required": [
           "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -353,17 +353,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -433,10 +428,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ConnectionList",
         "type": "object",
         "x-sdl": "entity"
@@ -562,17 +553,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -642,10 +628,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IvaluaRecordList",
         "type": "object",
         "x-sdl": "entity"
@@ -1009,17 +991,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1089,10 +1066,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IvaluaRecordList",
         "type": "object",
         "x-sdl": "entity"
@@ -1562,17 +1535,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1642,10 +1610,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IvaluaRecordList",
         "type": "object",
         "x-sdl": "entity"
@@ -2005,17 +1969,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2085,10 +2044,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IvaluaRecordList",
         "type": "object",
         "x-sdl": "entity"
@@ -2324,17 +2279,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2404,10 +2354,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IvaluaRecordList",
         "type": "object",
         "x-sdl": "entity"
@@ -2637,17 +2583,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2717,10 +2658,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IvaluaRecordList",
         "type": "object",
         "x-sdl": "entity"
@@ -2956,17 +2893,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3036,10 +2968,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IvaluaRecordList",
         "type": "object",
         "x-sdl": "entity"
@@ -3074,17 +3002,12 @@
           "Capability": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3155,8 +3078,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "name",
               "available",
               "note"
@@ -3168,17 +3089,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3265,8 +3181,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "tenant_url"
         ],
         "title": "AccessAudit",
@@ -3396,17 +3310,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3476,10 +3385,6 @@
             "type": "integer"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IvaluaRecordList",
         "type": "object",
         "x-sdl": "entity"
@@ -3892,6 +3797,7 @@
             "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3955,7 +3861,6 @@
         },
         "required": [
           "id",
-          "title",
           "deleted"
         ],
         "title": "DeleteResult",
@@ -3972,7 +3877,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 636,
+  "icon_size_bytes": 2528,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -3991,22 +3896,15 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "ivalua_connect_help",
       "slot": "center",
       "title": "Connect Ivalua",
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ivalua_sidebar",
@@ -4016,6 +3914,8 @@
       "icon": "",
       "refresh": "manual",
       "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60,
       "default_width": 340,
       "min_width": 280,
       "max_width": 460
@@ -4027,7 +3927,9 @@
       "tree": {},
       "icon": "ShoppingCart",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ivalua_settings",
@@ -4036,7 +3938,9 @@
       "tree": {},
       "icon": "settings",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ]
 }
